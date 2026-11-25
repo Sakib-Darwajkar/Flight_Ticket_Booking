@@ -1,0 +1,12 @@
+<header class="topbar">
+    <a class="brand" href="<%=request.getContextPath()%>/passenger/home.jsp">
+        SKY<span>WAY</span>
+    </a>
+
+    <nav>
+        <a href="<%=request.getContextPath()%>/passenger/home.jsp">Home</a>
+        <a href="<%=request.getContextPath()%>/passenger/search.jsp">Search Flights</a>
+        <a href="<%=request.getContextPath()%>/passenger/bookings.jsp">My Bookings</a>
+        <a href="<%=request.getContextPath()%>/auth/logout.jsp">Logout</a>
+    </nav>
+</header>

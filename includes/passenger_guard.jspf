@@ -1,0 +1,3 @@
+<%
+if(session.getAttribute("passengerId")==null){ response.sendRedirect(request.getContextPath()+"/auth/login.jsp"); return; }
+%>

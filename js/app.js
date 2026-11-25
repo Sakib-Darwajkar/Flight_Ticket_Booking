@@ -1,0 +1,3 @@
+function validateRequired(form){let ok=true;form.querySelectorAll("[required]").forEach(el=>{if(!el.value.trim()){el.style.borderColor="#c62828";ok=false}else{el.style.borderColor="#d8dfeb"}});if(!ok)alert("Please complete all required fields.");return ok}
+function updateSeatCount(){const n=document.querySelectorAll(".seat input:checked").length;const count=document.getElementById("seatCount");if(count)count.textContent=n;}
+document.addEventListener("change",e=>{if(e.target.matches(".seat input"))updateSeatCount()});

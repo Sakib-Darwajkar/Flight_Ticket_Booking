@@ -1,0 +1,1 @@
+<header class="topbar"><a class="brand" href="dashboard.jsp">SKY<span>WAY</span> ADMIN</a><nav><a href="dashboard.jsp">Admin Home</a><a href="add-flight.jsp">Add New Flight</a><a href="flights.jsp">Available Flights</a><a href="bookings.jsp">Bookings</a><a href="../auth/logout.jsp">Logout</a></nav></header>
